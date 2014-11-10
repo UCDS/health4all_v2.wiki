@@ -26,4 +26,7 @@ How to create the required Patient Registration Form?
 Login as an admin user. 
 Select: Settings->Forms->Create New
 ![Screenshot](https://raw.githubusercontent.com/UCDS/health4all_v2/master/docs/screenshot/create_form1.png)
+Then Select or Input into the necessary fields in the Create Form for Patient Registration
+Select number of Columns - defines the number of columns in which the patient information fields are laid out in a Desktop PC. The default setting is 3 columns. It automatically renders into a single column on smart phone screens.
+
 
