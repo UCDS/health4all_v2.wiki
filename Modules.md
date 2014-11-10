@@ -25,5 +25,5 @@ How to create the required Patient Registration Form?
 
 Login as an admin user. 
 Select: Settings->Forms->Create New
-
+![Screenshot](https://raw.githubusercontent.com/UCDS/health4all_v2/master/docs/screenshot/create_form1.png)
 
