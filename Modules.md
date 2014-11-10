@@ -39,7 +39,7 @@ Print Layout - Select from a list of print layouts available to print the patien
 
 Select the data fields to be filled in by selecting the options on the right vertical menu. As you click on the options, they will appear in the form preview on the left, in the sequence in which they have been selected. Deselect the menu options in case you need to remove or change the sequence of any of the patient data fields.
 
-![Screenshot](https://raw.githubusercontent.com/UCDS/health4all_v2/master/docs/screenshot/create_form3.png)
+![Screenshot](https://raw.githubusercontent.com/UCDS/health4all_v2/master/docs/screenshot/create_form5.png)
 
 To make any of the selected Patient Data fields mandatory for entry, click on the grey star next to the Field Label. The star will then turn to red color, indicating that it is a mandatory input field.
 
