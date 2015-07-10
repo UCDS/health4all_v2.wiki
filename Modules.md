@@ -1,5 +1,5 @@
 # Modules
-The following modules are available in Health4all
+The following Tabs are available in Health4all Application : 
 
 ## Patients
 * Out-Patient(OP) Registration
