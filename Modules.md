@@ -3,7 +3,10 @@ The following modules are available in Health4all
 
 ## [Patient Registration](#Patient)
 * Out-Patient(OP) Registration
+* Image Form
 * In-Patient(IP) Registration
+* View Patients
+* Update Patients
 
 ## Services
 * Diagnostics
