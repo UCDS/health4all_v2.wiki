@@ -1,7 +1,7 @@
 # Modules
 The following modules are available in Health4all
 
-## [Patient Registration](#Patient)
+## Patients
 * Out-Patient(OP) Registration
 * Image Form
 * In-Patient(IP) Registration
