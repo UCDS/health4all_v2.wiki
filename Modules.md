@@ -19,6 +19,21 @@ The following modules are available in Health4all
 * Consumables (In Progress)
 
 ## Reports
+* OP Summary
+* IP Summary
+* IP/OP Trends
+* ICD Code Summary
+* BloodBank Reports
+* Sanitation Evaluation
+* Orders Summary
+* Sensitivity Report
+* OP Detail
+* IP Detail
+* ICD Code Detail
+* Sanitation Evaluation
+
+## Help
+
 
 <h3 id="Patient">Patient Registration</h3>
 Health4All offers a unique and flexible feature for the end user to customise the Patient Registration Form both in terms of its Visual Layout and Patient Data to be captured. The rationale for this feature include:
