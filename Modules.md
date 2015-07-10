@@ -43,7 +43,7 @@ The following Tabs are available in Health4all Application :
 ## Patients
 This tab is used to register inpatients and outpatients and at the same time search for existing patients and update them if necessary. 
 
-# Out-Patient(OP) Registration
+### Out-Patient(OP) Registration
 
 <h3 id="Patient">Patient Registration</h3>
 Health4All offers a unique and flexible feature for the end user to customise the Patient Registration Form both in terms of its Visual Layout and Patient Data to be captured. The rationale for this feature include:
