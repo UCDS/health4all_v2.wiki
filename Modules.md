@@ -44,7 +44,7 @@ This tab is used to register inpatients and outpatients and at the same time sea
 
 ### Out-Patient(OP) Registration
 When the User clicks on this tab the screen displays fields to register a patient as displayed below
-User needs to enter the details and click on Submit to create a patient record
+User needs to enter the details and click on Submit to create a patient record. It also allows the user to search for an existing patient record. 
 
 
 
