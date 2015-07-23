@@ -74,8 +74,8 @@ Step 4 – User clicks on the “Submit” button to create an In-Patient record
 
 User can search and view the patients which have been enrolled till date and see the complete information with regards to the patient which involves below tabs: 
 
-*Patient Info
-*Clinical 
+* Patient Info
+* Clinical 
 * Diagnostics
 * Procedures
 * Prescription
@@ -87,8 +87,8 @@ User navigates from tab to tab to know the complete information about the patien
 
 User comes to this section if he wants to modify details on the patient record.  User can make changes in all the tabs below and update them. The print summary will contain all the changes which the user h as modified on the screen.  The changes done by the user will only be saved if the User clicks on “Update” after he has made the changes in all the below tabs.
 
-*Patient Info
-*Clinical 
+* Patient Info
+* Clinical 
 * Diagnostics
 * Procedures
 * Prescription
@@ -103,7 +103,7 @@ In the Services tab User will have to select Diagnostics, Blood Bank or Sanitati
 
 In this section User has option to perform activities related to Patients diagnostics : 
 
-*Order Tests
+* Order Tests
 * View Tests
 * Cancel  Orders
 * Approve Tests
@@ -113,7 +113,7 @@ In this section User has option to perform activities related to Patients diagno
 
 User is given an option to add and define Tests in to the system which later can be accessed in the Diagnostics section above: 
 
-*Test Method
+* Test Method
 * Test Group
 * Test Status Type
 * Test Name
@@ -127,7 +127,7 @@ User is given an option to add and define Tests in to the system which later can
 
 This section User is given an option to make changes in the Test particulars created in the “Add” section above : 
 
-*Test Method
+* Test Method
 * Test Group
 * Test Status Type
 * Test Name
