@@ -137,6 +137,20 @@ This section User is given an option to make changes in the Test particulars cre
 * Specimen Type
 * Sample Status 
 
+###Blood Bank
+This section allows the user to perform functions related Blood requirements for Patients. The default view(Place)  for the user in this section is that he can search a Blood Camp or a Bank and its current balances of various blood types.
+
+* Place
+* Create Slots
+* Walkin
+* Medical Checkup
+* Bleeding
+* Grouping
+* Component Preparation
+* Screening
+* Request
+* Issue
+* Discard
 
 
 
