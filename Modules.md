@@ -43,7 +43,17 @@ The following Tabs are available in Health4all Application:
 This tab is used to register inpatients and outpatients and at the same time search for existing patients and update them if necessary. 
 
 ### Out-Patient(OP) Registration
+
+How to Register an new outpatient visit ?
+
+User goes to **Patients --> OutPatient --> (Form Name : will differ based on uer creation)**
+
+If the form has an option to capture an image of the Patient --> IT will prompt the user to select the device --> User must select the device name in the "Camera to Share" section and select "Share Selected Device"
+
+Note : Different browsers show different pops up to enable usage of camera.
+
 When the User clicks on this tab the screen displays fields to register a patient as displayed below
+
 User needs to enter the details and click on Submit to create a patient record. User can also take a print out once the record is created successfully. It also allows the user to search for an existing patient record. 
 
 Step 1 – User enquires if it is a new patient or existing patient
