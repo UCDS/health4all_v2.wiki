@@ -1,5 +1,10 @@
 ## Patients
 
+•	Out-Patient(OP) Registration
+•	In-Patient(IP) Registration
+•	View Patients
+•	Update Patients
+
 This tab is used to register inpatients and outpatients and at the same time search for existing patients and update them if necessary. 
 
 ### Out-Patient(OP) Registration
