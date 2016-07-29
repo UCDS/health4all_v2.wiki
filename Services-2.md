@@ -1,8 +1,8 @@
 #• Diagnostics
-#Order Tests
-#View Tests
-#Cancel Orders
-#Approve Tests
-#View Results
+##Order Tests
+##View Tests
+##Cancel Orders
+##Approve Tests
+##View Results
 #• BloodBank
 #• Sanitation
